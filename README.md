@@ -62,7 +62,7 @@
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shravanip29&show_icons=true&theme=dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aastha3399&show_icons=true&theme=dark)
 
 ## 🤝 Connect With Me
 
